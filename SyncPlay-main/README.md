@@ -4,7 +4,7 @@
 ASE 420 Individual Project — Northern Kentucky University
 
 ## Project Links
-- **Public GitHub repository:** https://github.com/Jacob-Robbins3/SyncPlay
+- **Public GitHub repository:** https://github.com/Jacob-Robbins3/SyncPlay-
 - **README and setup instructions:** https://github.com/Jacob-Robbins3/SyncPlay/blob/main/README.md
 - **Code:** https://github.com/Jacob-Robbins3/SyncPlay/tree/main/app
 - **Tests:** https://github.com/Jacob-Robbins3/SyncPlay/tree/main/tests
